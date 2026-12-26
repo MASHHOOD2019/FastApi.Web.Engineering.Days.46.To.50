@@ -1,0 +1,11 @@
+{
+  "name": "day-48-optimistic-queue",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "react": "^18.3.1"
+  }
+}

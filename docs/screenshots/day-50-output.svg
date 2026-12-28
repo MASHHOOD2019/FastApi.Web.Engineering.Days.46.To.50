@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="367" viewBox="0 0 980 367"><rect width="980" height="367" rx="10" fill="#0b1020"/><circle cx="22" cy="20" r="6" fill="#ff5f57"/><circle cx="44" cy="20" r="6" fill="#febc2e"/><circle cx="66" cy="20" r="6" fill="#28c840"/><text x="88" y="25" fill="#8b9bb4" font-family="monospace" font-size="13">Day 50 actual test output - FastApi.Web.Engineering.Days.46.To.50</text><text x="18" y="58" fill="#d6deeb" font-family="monospace" font-size="13">/tmp/d50venv/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` </text>
+<text x="18" y="77" fill="#d6deeb" font-family="monospace" font-size="13">  with `starlette.testclient` is deprecated; install `httpx2` instead.</text>
+<text x="18" y="96" fill="#d6deeb" font-family="monospace" font-size="13">  from starlette.testclient import TestClient as TestClient  # noqa</text>
+<text x="18" y="115" fill="#d6deeb" font-family="monospace" font-size="13">test_create_then_retry_replays_without_duplicate (test_app.IntakeTests.test_create_then_retry_replays_without_</text>
+<text x="18" y="134" fill="#d6deeb" font-family="monospace" font-size="13">  duplicate) ... ok</text>
+<text x="18" y="153" fill="#d6deeb" font-family="monospace" font-size="13">test_get_roundtrip_and_404 (test_app.IntakeTests.test_get_roundtrip_and_404) ... ok</text>
+<text x="18" y="172" fill="#d6deeb" font-family="monospace" font-size="13">test_key_scoped_per_client (test_app.IntakeTests.test_key_scoped_per_client) ... ok</text>
+<text x="18" y="191" fill="#d6deeb" font-family="monospace" font-size="13">test_missing_key_rejected (test_app.IntakeTests.test_missing_key_rejected) ... ok</text>
+<text x="18" y="210" fill="#d6deeb" font-family="monospace" font-size="13">test_same_key_different_body_is_conflict (test_app.IntakeTests.test_same_key_different_body_is_conflict) ... o</text>
+<text x="18" y="229" fill="#d6deeb" font-family="monospace" font-size="13">  k</text>
+<text x="18" y="248" fill="#d6deeb" font-family="monospace" font-size="13">test_validation_rejects_bad_asset_id (test_app.IntakeTests.test_validation_rejects_bad_asset_id) ... ok</text>
+<text x="18" y="267" fill="#d6deeb" font-family="monospace" font-size="13">test_abandon_releases_failed_claim (test_app.StoreTests.test_abandon_releases_failed_claim) ... ok</text>
+<text x="18" y="286" fill="#d6deeb" font-family="monospace" font-size="13">test_in_progress_duplicate_and_ttl_expiry (test_app.StoreTests.test_in_progress_duplicate_and_ttl_expiry) ... </text>
+<text x="18" y="305" fill="#d6deeb" font-family="monospace" font-size="13">  ok</text>
+<text x="18" y="324" fill="#d6deeb" font-family="monospace" font-size="13">----------------------------------------------------------------------</text>
+<text x="18" y="343" fill="#d6deeb" font-family="monospace" font-size="13">Ran 8 tests in 0.117s</text>
+<text x="18" y="362" fill="#d6deeb" font-family="monospace" font-size="13">OK</text></svg>
